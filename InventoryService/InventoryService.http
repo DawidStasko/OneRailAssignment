@@ -1,0 +1,12 @@
+
+
+POST {{InventoryService_HostAddress}}/inventory
+Content-Type: application/json
+Authorization: Bearer {{tokenWrite}}
+
+{
+  "ProductId": "350ed28a-27cf-4f31-9767-8d79e6e42c46",
+  "Quantity" : 22
+}
+
+###

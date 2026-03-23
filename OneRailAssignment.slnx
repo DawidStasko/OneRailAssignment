@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Readme.md" />
+    <File Path="Requirements.md" />
+  </Folder>
+  <Project Path="DataContracts/DataContracts.csproj" Id="1e536991-2155-4b04-b0ef-1ef57a636e1e" />
+  <Project Path="InventoryService/InventoryService.csproj" />
+  <Project Path="OneRailAssignment.AppHost/OneRailAssignment.AppHost.csproj" Id="4b0634a1-4abe-43e6-b10d-d0b098211cac" />
+  <Project Path="OneRailAssignment.ServiceDefaults/OneRailAssignment.ServiceDefaults.csproj" />
+  <Project Path="ProductsService/ProductsService.csproj" />
+  <Project Path="SharedUtilities/SharedUtilities.csproj" Id="1cfacf85-a75f-4195-84aa-34751b7b126f" />
+</Solution>

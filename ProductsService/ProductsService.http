@@ -1,0 +1,54 @@
+
+GET {{ProductsService_HostAddress}}/products
+Authorization: Bearer {{tokenRead}}
+###
+
+POST {{ProductsService_HostAddress}}/products
+Content-Type: application/json
+Authorization: Bearer {{tokenWrite}}
+
+{
+  "Name":"Product1", 
+  "Price":1231.3, 
+  "Description":"Some desc"
+}
+
+###
+
+POST {{ProductsService_HostAddress}}/products
+Content-Type: application/json
+Authorization: Bearer {{tokenWrite}}
+
+{
+  "Name":"Product2", 
+  "Price":155, 
+  "Description":"Another description"
+}
+
+###
+
+POST {{ProductsService_HostAddress}}/products
+Content-Type: application/json
+Authorization: Bearer {{tokenWrite}}
+
+{
+  "Name":"Product32", 
+  "Price":12.3, 
+  "Amount" : 5
+}
+
+###
+
+POST {{ProductsService_HostAddress}}/products
+Content-Type: application/json
+Authorization: Bearer {{tokenWrite}}
+
+{
+  "Name":"Product3242", 
+  "Price":32.14, 
+  "Amount" : 1534,
+  "Description":"The long descriptive description of the latest product."
+}
+
+###
+
